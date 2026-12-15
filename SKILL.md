@@ -2,16 +2,11 @@
 name: openmax-product-faq
 version: 0.2.0
 description: >-
-  Official OpenMax product FAQ and knowledge base (customer-facing, synced from
-  openmax-product-kb). Use it to answer any question about OpenMax / OpenMax Workspace
-  as a product: what it is and how to use it, features, plans and pricing, trial,
-  Credits billing, subscription renewal, refunds and invoices, digital employees
-  (Agents), IM channel setup, connectors, projects and tasks, org and seats, security
-  and compliance, limitations, troubleshooting. Product questions MUST be checked here
+  Official OpenMax product FAQ (customer-facing): use it for any question about
+  OpenMax / OpenMax Workspace as a product. Product questions MUST be checked here
   first; never answer them from memory. Not the org's own Workspace KnowledgeBase
-  (that is the openmax skill's kb CLI). Chinese triggers: OpenMax 是什么, 怎么用, 积分,
-  套餐, 价格, 多少钱, 怎么收费, 试用, 扣费, 续费, 退款, 发票, 数字员工, 员工休眠, 飞书,
-  企业微信, 钉钉, 微信, 连接器, 安全合规, 支持吗, 能不能, 报错.
+  (that is the openmax skill's kb CLI). Chinese triggers: 积分, 套餐, 价格, 多少钱,
+  试用, 续费, 退款, 发票, 数字员工, 飞书, 企业微信, 钉钉, 报错.
 type: utility
 
 lifecycle:
@@ -51,6 +46,16 @@ pricing, Credits, channels, limits, troubleshooting, escalation rules), mirrored
 locally from the public `openmax-product-kb` repo. It is **not** the organization's
 own Workspace KnowledgeBase — that one is reached through the openmax skill's `kb` CLI.
 Formerly named `openmax-kb`; the old `~/zylos/.claude/skills/openmax-kb/` path is gone.
+
+## When to use
+
+Any question about OpenMax / OpenMax Workspace as a product: what it is and how to use
+it, features, plans and pricing, trial, Credits billing, subscription renewal, refunds
+and invoices, digital employees (Agents), IM channel setup, connectors, projects and
+tasks, org and seats, security and compliance, limitations, troubleshooting.
+
+Chinese triggers besides those in the description: OpenMax 是什么, 怎么用, 怎么收费,
+扣费, 员工休眠, 微信, 连接器, 安全合规, 支持吗, 能不能.
 
 ## Answering rules (mandatory)
 

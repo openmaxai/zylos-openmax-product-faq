@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- SKILL.md: slimmed the `description` to its triggers and scope; the full topic list and
+  extra Chinese trigger words moved to a new "When to use" body section.
+
 ## [0.2.0] - 2026-10-27
 
 Renamed from `openmax-kb` (repo `openmaxai/zylos-openmax-kb`) to `openmax-product-faq`
