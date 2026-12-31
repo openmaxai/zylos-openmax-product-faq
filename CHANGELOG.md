@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-12-30
+
 ### Changed
 - `SKILL.md` now directs agents to use only `kb.js` output for product facts. Test snapshots ship as gzip archives.
 - SKILL.md: slimmed the `description` to its triggers and scope; the full topic list and

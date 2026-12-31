@@ -1,6 +1,6 @@
 ---
 name: openmax-product-faq
-version: 0.2.0
+version: 0.2.1
 description: >-
   Official OpenMax product FAQ (customer-facing): use it for any question about
   OpenMax / OpenMax Workspace as a product. Product questions MUST be checked here
